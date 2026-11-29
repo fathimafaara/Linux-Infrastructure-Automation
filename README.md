@@ -1,10 +1,12 @@
 # Linux Infrastructure Deployment & Automation System
 
-A Bash-Based Linux Infrastructure Automation Project
+**A Bash-Based Linux Infrastructure Automation Project**
+
+---
 
 ## Project Overview
 
-The Linux Infrastructure Deployment & Automation System is a hands-on Linux administration and automation project developed using Bash scripting on Ubuntu Server.
+The **Linux Infrastructure Deployment & Automation System** is a hands-on Linux administration and automation project developed using Bash scripting on Ubuntu Server.
 
 The project focuses on automating essential Linux system administration tasks through individual Bash scripts and an interactive menu-driven interface.
 
@@ -20,40 +22,33 @@ It demonstrates practical experience in Linux server management, infrastructure 
 
 ## Key Features
 
-1. Automated Server Setup
-
+### 1. Automated Server Setup
 Automates essential Linux server setup and configuration tasks.
 
-2. System Information & Health Check
-
+### 2. System Information & Health Check
 Collects system information and monitors basic system health and resource usage.
 
-3. Automated Directory & File Management
-
+### 3. Automated Directory & File Management
 Creates and manages directories and files within the project workspace.
 
-4. Service Management
-
+### 4. Service Management
 Checks and manages Linux system services.
 
-5. Automated Backup System
-
+### 5. Automated Backup System
 Automates backup operations and stores backup files in the designated backup directory.
 
-6. Log Management
-
+### 6. Log Management
 Organizes and manages project log files and execution records.
 
-7. Network & Connectivity Check
-
+### 7. Network & Connectivity Check
 Performs basic network connectivity checks and generates network reports.
 
-8. Interactive Automation Menu
-
+### 8. Interactive Automation Menu
 Provides a menu-driven interface to execute all eight automation functionalities.
 
 ## Project Structure
 
+```text
 Linux-Infrastructure-Automation/
 │
 ├── scripts/
@@ -67,42 +62,51 @@ Linux-Infrastructure-Automation/
 │   └── Images/
 │
 └── README.md
+```
 
 ## Technologies & Tools
 
-- Operating System: Ubuntu Server
-- Scripting Language: Bash
-- Virtualization: Oracle VirtualBox
-- Version Control: Git
-- Repository Hosting: GitHub
+- **Operating System:** Ubuntu Server
+- **Scripting Language:** Bash
+- **Virtualization:** Oracle VirtualBox
+- **Version Control:** Git
+- **Repository Hosting:** GitHub
 
 ## Installation & Execution
 
-1. Clone the Repository
+### 1. Clone the Repository
 
+```bash
 git clone https://github.com/fathimafaara/Linux-Infrastructure-Automation.git
+```
 
-2. Navigate to the Project Directory
+### 2. Navigate to the Project Directory
 
+```bash
 cd Linux-Infrastructure-Automation
+```
 
-3. Grant Execution Permissions
+### 3. Grant Execution Permissions
 
+```bash
 chmod +x scripts/*.sh
+```
 
-4. Run the Interactive Automation Menu
+### 4. Run the Interactive Automation Menu
 
+```bash
 bash scripts/automation_menu.sh
+```
 
 Follow the on-screen menu to select and execute the required functionality.
 
-Note: Certain administrative operations may require sudo privileges.
+**Note:** Certain administrative operations may require `sudo` privileges.
 
 ## Testing & Results
 
 All eight functionalities were implemented and tested in an Ubuntu Server virtual machine.
 
-Screenshots of the actual terminal outputs and functionality tests are included directly in this GitHub repository to demonstrate the implementation and execution of each feature.
+Screenshots of actual terminal outputs and functionality tests are included in this GitHub repository to demonstrate the implementation and execution of each feature.
 
 ## Skills Demonstrated
 
@@ -118,11 +122,9 @@ Screenshots of the actual terminal outputs and functionality tests are included 
 
 ## Author
 
-Fathima Faara
+**Fathima Faara**
 
-Aspiring Cloud Engineer
+*Aspiring Cloud Engineer*
 
 
 ---
-
-Developed as a practical learning project on my journey towards becoming a Cloud Engineer.
