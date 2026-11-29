@@ -1,0 +1,225 @@
+=============================================
+           AUTOMATED SERVER SETUP            
+=============================================
+Date: Sun Nov 29 06:42:00 AM UTC 2026
+Hostname: ubuntu
+
+[1] Updating package information...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Get:2 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Get:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+Get:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+Get:5 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [764 kB]
+Get:6 http://lk.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Packages [926 kB]
+Get:7 http://lk.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [205 kB]
+Get:8 http://lk.archive.ubuntu.com/ubuntu resolute-updates/main amd64 Components [110 kB]
+Get:9 http://lk.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Packages [401 kB]
+Get:10 http://security.ubuntu.com/ubuntu resolute-security/main Translation-en [165 kB]
+Get:11 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Components [46.6 kB]
+Get:12 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [228 kB]
+Get:13 http://lk.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
+Get:14 http://lk.archive.ubuntu.com/ubuntu resolute-updates/universe amd64 Components [208 kB]
+Get:15 http://lk.archive.ubuntu.com/ubuntu resolute-backports/universe amd64 Components [1,056 B]
+Get:16 http://security.ubuntu.com/ubuntu resolute-security/universe Translation-en [74.4 kB]
+Get:17 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Components [62.8 kB]
+Fetched 3,731 kB in 7s (519 kB/s)
+Reading package lists...
+Building dependency tree...
+Reading state information...
+71 packages can be upgraded. Run 'apt list --upgradable' to see them.
+
+[2] Installing essential utilities...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.18.0-1ubuntu2.8).
+curl set to manually installed.
+wget is already the newest version (1.25.0-2ubuntu4.4).
+wget set to manually installed.
+git is already the newest version (1:2.53.0-1ubuntu1.1).
+git set to manually installed.
+htop is already the newest version (3.4.1-5build2).
+htop set to manually installed.
+unzip is already the newest version (6.0-29ubuntu1).
+unzip set to manually installed.
+Solving dependencies...
+Installing:
+  tree
+
+Summary:
+  Upgrading: 0, Installing: 1, Removing: 0, Not Upgrading: 71
+  Download size: 53.5 kB
+  Space needed: 125 kB / 5,260 MB available
+
+Get:1 http://lk.archive.ubuntu.com/ubuntu resolute/universe amd64 tree amd64 2.3.1-1 [53.5 kB]
+Fetched 53.5 kB in 1s (37.2 kB/s)
+Selecting previously unselected package tree.
+(Reading database… (Reading database… 5%(Reading database… 10%(Reading database… 15%(Reading database… 20%(Reading database… 25%(Reading database… 30%(Reading database… 35%(Reading database… 40%(Reading database… 45%(Reading database… 50%(Reading database… 55%(Reading database… 60%(Reading database… 65%(Reading database… 70%(Reading database… 75%(Reading database… 80%(Reading database… 85%(Reading database… 90%(Reading database… 95%(Reading database… 100%(Reading database… 140419 files and directories currently installed.)
+Preparing to unpack …/tree_2.3.1-1_amd64.deb…
+Unpacking tree (2.3.1-1)…
+Setting up tree (2.3.1-1)…
+Processing triggers for man-db (2.13.1-1build1)…
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+
+[3] Checking installed utilities...
+curl: Installed
+wget: Installed
+git: Installed
+tree: Installed
+htop: Installed
+unzip: Installed
+
+Server setup completed successfully!
+Log saved to: /home/ubuntu/Linux-Infrastructure-Automation/logs/server_setup.log
+====================================
+=============================================
+           AUTOMATED SERVER SETUP            
+=============================================
+Date: Sun Nov 29 01:36:52 PM UTC 2026
+Hostname: ubuntu
+
+[1] Updating package information...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Ign:1 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Ign:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:1 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Err:2 http://security.ubuntu.com/ubuntu resolute-security InRelease
+  Temporary failure resolving 'security.ubuntu.com'
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Ign:1 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Err:1 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Err:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Err:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+71 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute-backports/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://security.ubuntu.com/ubuntu/dists/resolute-security/InRelease  Temporary failure resolving 'security.ubuntu.com'
+Warning: Some index files failed to download. They have been ignored, or old ones used instead.
+
+[2] Installing essential utilities...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.18.0-1ubuntu2.8).
+wget is already the newest version (1.25.0-2ubuntu4.4).
+git is already the newest version (1:2.53.0-1ubuntu1.1).
+tree is already the newest version (2.3.1-1).
+htop is already the newest version (3.4.1-5build2).
+unzip is already the newest version (6.0-29ubuntu1).
+Solving dependencies...
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 71
+
+[3] Checking installed utilities...
+curl: Installed
+wget: Installed
+git: Installed
+tree: Installed
+htop: Installed
+unzip: Installed
+
+Server setup completed successfully!
+Log saved to: /home/ubuntu/Linux-Infrastructure-Automation/logs/server_setup.log
+====================================
+=============================================
+           AUTOMATED SERVER SETUP            
+=============================================
+Date: Sun Nov 29 01:44:24 PM UTC 2026
+Hostname: ubuntu
+
+[1] Updating package information...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Ign:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:2 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Err:1 http://security.ubuntu.com/ubuntu resolute-security InRelease
+  Temporary failure resolving 'security.ubuntu.com'
+Ign:2 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Ign:2 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+Ign:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+Ign:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+Err:2 http://lk.archive.ubuntu.com/ubuntu resolute InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Err:3 http://lk.archive.ubuntu.com/ubuntu resolute-updates InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Err:4 http://lk.archive.ubuntu.com/ubuntu resolute-backports InRelease
+  Temporary failure resolving 'lk.archive.ubuntu.com'
+Reading package lists...
+Building dependency tree...
+Reading state information...
+71 packages can be upgraded. Run 'apt list --upgradable' to see them.
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute-updates/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://lk.archive.ubuntu.com/ubuntu/dists/resolute-backports/InRelease  Temporary failure resolving 'lk.archive.ubuntu.com'
+Warning: Failed to fetch http://security.ubuntu.com/ubuntu/dists/resolute-security/InRelease  Temporary failure resolving 'security.ubuntu.com'
+Warning: Some index files failed to download. They have been ignored, or old ones used instead.
+
+[2] Installing essential utilities...
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.18.0-1ubuntu2.8).
+wget is already the newest version (1.25.0-2ubuntu4.4).
+git is already the newest version (1:2.53.0-1ubuntu1.1).
+tree is already the newest version (2.3.1-1).
+htop is already the newest version (3.4.1-5build2).
+unzip is already the newest version (6.0-29ubuntu1).
+Solving dependencies...
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 71
+
+[3] Checking installed utilities...
+curl: Installed
+wget: Installed
+git: Installed
+tree: Installed
+htop: Installed
+unzip: Installed
+
+Server setup completed successfully!
+Log saved to: /home/ubuntu/Linux-Infrastructure-Automation/logs/server_setup.log
+====================================

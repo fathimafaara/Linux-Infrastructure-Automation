@@ -1,0 +1,43 @@
+==============================================
+           SYSTEM HEALTH REPORT               
+==============================================
+Date: Sun Nov 29 01:54:35 PM UTC 2026
+
+----- HOSTNAME -----
+ubuntu
+
+----- OPERATING SYSTEM -----
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+
+----- KERNAL VERSION -----
+7.0.0-44-generic
+
+----- SYSTEM UPTIME -----
+up 8 hours, 10 minutes
+
+----- CPU INFORMATION -----
+CPU(s):                                  1
+On-line CPU(s) list:                     0
+Model name:                              Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz
+NUMA node0 CPU(s):                       0
+
+----- MEMORY USAGE -----
+               total        used        free      shared  buff/cache   available
+Mem:           2.6Gi       410Mi       1.4Gi       1.4Mi       929Mi       2.2Gi
+Swap:          2.1Gi          0B       2.1Gi
+
+----- DISK USAGE -----
+Filesystem                         Size  Used Avail Use% Mounted on
+tmpfs                              530M  1.1M  529M   1% /run
+/dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.8G  4.9G  54% /
+tmpfs                              1.3G     0  1.3G   0% /dev/shm
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs                              1.3G     0  1.3G   0% /tmp
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+/dev/sda2                          2.0G  185M  1.7G  11% /boot
+none                               1.0M     0  1.0M   0% /run/credentials/systemd-networkd.service
+none                               1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs                              265M  8.0K  265M   1% /run/user/1000
+
+System health report completed.
+=========================================

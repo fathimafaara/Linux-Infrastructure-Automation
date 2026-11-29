@@ -1,0 +1,8 @@
+LOG MANAGEMENT REPORT
+Generated: 2026-11-29_13-55-23
+
+Available Log Files:
+server_setup.log
+
+Log Directory Size:
+16K	/home/ubuntu/Linux-Infrastructure-Automation/logs

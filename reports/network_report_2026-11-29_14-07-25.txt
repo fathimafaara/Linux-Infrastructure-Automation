@@ -1,0 +1,16 @@
+Network Connectivity Report
+Sun Nov 29 02:07:27 PM UTC 2026
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 metric 100 fd17:625c:f037:2:a00:27ff:fe53:7c3a/64 fe80::a00:27ff:fe53:7c3a/64 
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
+10.0.2.2 dev enp0s3 proto dhcp scope link src 10.0.2.15 metric 100 
+10.201.150.69 via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.
+64 bytes from 8.8.8.8: icmp_seq=1 ttl=116 time=202 ms
+64 bytes from 8.8.8.8: icmp_seq=2 ttl=116 time=506 ms
+64 bytes from 8.8.8.8: icmp_seq=3 ttl=116 time=128 ms
+
+--- 8.8.8.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 1998ms
+rtt min/avg/max/mdev = 127.969/278.456/505.804/163.545 ms
