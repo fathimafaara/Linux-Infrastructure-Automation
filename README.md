@@ -126,5 +126,6 @@ Screenshots of actual terminal outputs and functionality tests are included in t
 
 *Aspiring Cloud Engineer*
 
+Aspiring Cloud Engineer | Cloud Computing & Networking | Python | Software Development
 
 ---
